@@ -8,7 +8,7 @@
 * a help function that displays a well-formatted help-text
 * and some other goodies
 
-... from a template that contains a simple DSL for specifying options and corresponding help text.
+... from a template that contains definitions in a simple DSL for specifying options and corresponding help text.
 
 ***`sogen` keeps help-items always in sync with corresponding options***
 
@@ -153,4 +153,3 @@ TEXT       ::= '[^\n]*'
 ## Multi-Parameter Options
 
 ## Debugging
-
