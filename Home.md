@@ -44,7 +44,7 @@ echo "Hello $name"
 Now let's `sogen` do its' magic...
 
 ```
-$ sogen -e hello.sh
+$ sogen -e hello.sogen
 ```
 
 ... and see what we've got:
@@ -70,7 +70,7 @@ Hello World
 
 Also looks good.
 
-And now let's use the option we introduced:
+And now let's use an option we introduced:
 
 
 ```
